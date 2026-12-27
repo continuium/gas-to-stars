@@ -2,6 +2,20 @@
 
 A gas cloud collapses under its own gravity into a group of stars, in your browser. Physics in C, compiled to WebAssembly; drawing in JavaScript on a canvas.
 
+## Screenshots
+
+| Gas cloud | Collapse into stars |
+| --- | --- |
+| ![Gas cloud](docs/images/1-cloud.png) | ![Collapse into stars](docs/images/2-collapse.png) |
+
+| Following a small red star | Following a massive blue star |
+| --- | --- |
+| ![Following a small red star](docs/images/3-small-star.png) | ![Following a massive blue star](docs/images/4-massive-star.png) |
+
+| Planet run, red star | Planet run, blue star |
+| --- | --- |
+| ![Planet run, red star](docs/images/5-disk-red.png) | ![Planet run, blue star](docs/images/6-disk-blue.png) |
+
 ## Run
 
 Open `index.html`. It is a single file with no server or install.
@@ -46,4 +60,5 @@ web/glue.js     loads the WebAssembly
 tools/build.py  builds index.html
 test/           comparison with the original JavaScript
 index.html      prebuilt page
+docs/images/    screenshots
 ```
